@@ -28,7 +28,7 @@ const PACKAGES = [
   {
     id: "signature",
     name: "The Signature",
-    price: 2650, // range given: $2,400–2,900
+    price: 1325, // 50% off standard rate (was $2,650; range given: $2,400–2,900)
     hours: "3",
     tagline: "Our most-booked package — unlimited prints with a custom overlay matched to your invitation suite.",
     features: [
@@ -43,7 +43,7 @@ const PACKAGES = [
   {
     id: "bespoke",
     name: "The Bespoke",
-    price: 4300, // range given: $3,800–4,800
+    price: 2150, // 50% off standard rate (was $4,300; range given: $3,800–4,800)
     hours: "4–5",
     tagline: "Our most elevated experience — editorial-style styling for weddings and galas that want a signature moment.",
     features: [
