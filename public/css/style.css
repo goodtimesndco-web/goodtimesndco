@@ -244,7 +244,7 @@ p { margin: 0 0 1em; }
 }
 
 /* Decorative tilted photo-strip accent bleeding into the hero corner */
-.hero-strip-decor {
+.photo-strip.hero-strip-decor {
   position: absolute;
   top: -40px;
   right: 6%;
@@ -253,7 +253,7 @@ p { margin: 0 0 1em; }
   display: none;
 }
 @media (min-width: 900px) {
-  .hero-strip-decor { display: block; }
+  .photo-strip.hero-strip-decor { display: block; }
 }
 
 /* ---------- Cards / grids ---------- */
